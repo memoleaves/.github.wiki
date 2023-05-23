@@ -2,9 +2,9 @@
 이곳에는 프로젝트에 대한 상세 설명과 구현 과정, 사용법 등 내용 전반을 정리합니다.
 
 # Index
-## [1.How To Use](./HowToUse)
-## [2.Considerations](./Considerations)
-## [3.Procedures](./Procedures)
+## [01. How To Use](./HowToUse)
+## [02. Considerations](./Considerations)
+## [03. Procedures](./Procedures)
 
 # Stack
 ### Front-End
